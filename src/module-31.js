@@ -1,0 +1,2 @@
+// Synthetic acceptance module 31.
+export const value31 = 31;
